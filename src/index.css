@@ -1,0 +1,132 @@
+@import "tailwindcss";
+/* Header Styles */
+#header {
+  text-align: center;
+  margin: 3rem auto;
+}
+
+#header img {
+  width: 5rem;
+  height: 5rem;
+  object-fit: contain;
+  background-color: transparent;
+  display: block;
+  margin: 0 auto;
+}
+
+#header h1 {
+  font-size: 2rem;
+  color: #c2e9e0;
+  margin-top: 1rem;
+}
+
+/* User Input Styles */
+#user-input {
+  padding: 2rem;
+  max-width: 50rem;
+  margin: 2rem auto;
+  border-radius: 1rem;
+  background: linear-gradient(180deg, #307e6c, #2b996d);
+}
+
+.input-group {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+#user-input p {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+#user-input label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #c2e9e0;
+}
+
+#user-input input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #76c0ae;
+  border-radius: 0.25rem;
+  background-color: transparent;
+  color: #c2e9e0;
+  font-size: 1rem;
+}
+
+#user-input input:focus {
+  outline: none;
+  border-color: #c2e9e0;
+}
+
+/* Center Text */
+.center {
+  text-align: center;
+  color: #c2e9e0;
+  font-size: 1.2rem;
+  margin: 2rem;
+}
+
+/* Results Table Styles */
+#result {
+  max-width: 50rem;
+  margin: 2rem auto;
+  padding: 1rem;
+  border-collapse: collapse;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background: linear-gradient(180deg, #307e6c, #2b996d);
+}
+
+#result thead {
+  background-color: #0c4f3d;
+}
+
+#result th {
+  padding: 1rem;
+  text-align: left;
+  color: #c2e9e0;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+#result tbody tr {
+  border-bottom: 1px solid #2d6f5f;
+}
+
+#result tbody tr:last-child {
+  border-bottom: none;
+}
+
+#result td {
+  padding: 1rem;
+  color: #c2e9e0;
+  font-size: 1rem;
+  text-align: left;
+}
+
+#result tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* General Body Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Quicksand', sans-serif;
+  background: radial-gradient(#303b37, #1a1f1d);
+  color: #e1eeeb;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
